@@ -14,8 +14,7 @@ I've also automated work that people were doing by hand, like turning a weekly i
 - **Design workflows for AI coding agents.** [Agentic Software Framework](https://github.com/KJG54/Agentic-Software-Framework) lets several agents share one Git repo, with task claims, handoffs, and outputs checked against schemas.
 - **Run AI on my own hardware.** I serve open models on a single RTX 3090 and connect them to tools like [Toolbox](https://github.com/KJG54/Toolbox), which reviews video, images, audio, and 3D assets without sending files to the cloud.
 - **Automate manual work.** Built a spreadsheet-driven audit for serialized inventory that flagged count discrepancies automatically instead of by hand.
-- **Operate security systems.** Ran access control, CCTV, and alarm systems in enterprise data centers and worked with IT to resolve issues.
-- **Ship web apps.** Built and deployed my portfolio with Astro, Tailwind CSS, and GSAP; trained in full-stack Java and Vue.js at Tech Elevator.
+- **Ship web apps.** Built and deployed my portfolio with Astro, Tailwind CSS, and GSAP; trained in full-stack Java and Vue.js.
 
 #### Projects
 
