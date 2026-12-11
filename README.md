@@ -4,7 +4,7 @@ I build software, run my own systems, and like knowing how things work underneat
 
 I've also automated work that people were doing by hand, like turning a weekly inventory audit into a process that flags discrepancies on its own. Right now I'm finishing a degree in Computer Science and building new projects in Python and SQL aimed at data work. I'm looking for a role in IT support, systems, software, or data.
 
-**Portfolio:** [krystian-garcia-portfolio.vercel.app](https://krystian-garcia-portfolio.vercel.app) · **LinkedIn:** [krystian-garcia](https://www.linkedin.com/in/krystian-garcia) · Open to roles in North Carolina or remote, starting May 2027
+**Portfolio:** [krystian-garcia-portfolio.vercel.app](https://krystian-garcia-portfolio.vercel.app) · **LinkedIn:** [krystian-garcia](https://www.linkedin.com/in/krystian-garcia)
 
 ---
 
