@@ -1,6 +1,6 @@
 ### Hello world, my name is KJ
 
-I build software, run my own systems, and like knowing how things work underneath. Most of my projects are tools for building software with AI coding agents, and I host the models they run on myself instead of relying on the cloud. I have a deep passion for tech and learnings, so I am constantly coming up with new project ideas and gaining more knowledge. I learn by doing and thats why I run Linux, use docker, build my own PCs and home network, and tune AI models to get the most out of my GPU. I'm in it for the love of that game and hope to continue to learn and progress as time goes on. Thank you for visiting my Github!
+I build software, run my own systems, and like knowing how things work underneath. Most of my projects are tools for building software with AI coding agents, and I host the models they run on myself instead of relying on the cloud. I have a deep passion for tech and learning, so I am constantly coming up with new project ideas and producing better results over time. I learn by doing and thats why I run Linux, use docker, build my own PCs and home network, and tune AI models to get the most out of my GPU. I'm in it for the love of that game and hope to continue to learn and progress as time goes on. Thank you for visiting my Github!
 
 **Portfolio:** [krystian-garcia-portfolio.vercel.app](https://krystian-garcia-portfolio.vercel.app) · **LinkedIn:** [krystian-garcia](https://www.linkedin.com/in/krystian-garcia)
 
